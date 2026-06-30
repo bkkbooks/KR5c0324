@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0324/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0324/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 真元妙道要略
+  date: '2015-08-29 00:56:07.246990'
+  source:
+    repository: kanripo
+    path: KR5c0324
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0324_000-ZTDZ.yaml, hash: 'sha256:f43c387ca2c37c376fc57068810977a9d4f33c1aecf9f3c3cfd69c760f4c38da'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0324_000-ZTDZ.markers.yaml, hash: 'sha256:e6d3652c9f5fe71f63baf930a1a20cffb1ee24a1a00f43bc01b304fa6eef0289'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0324_SJB_000-190291b
+    span:
+    - body
+    - 0
+    - 6111
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:56b416876b85697c8990f1b2a6746af3f21f1c0fe6ccf67f612886a8da97fcde
